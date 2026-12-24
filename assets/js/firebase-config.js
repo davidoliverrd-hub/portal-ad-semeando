@@ -1,17 +1,18 @@
-// Import the functions you need from the SDKs you need
-import { initializeApp } from "firebase/app";
-// TODO: Add SDKs for Firebase products that you want to use
-// https://firebase.google.com/docs/web/setup#available-libraries
+// ATENÇÃO: NÃO ALTERE ESTAS TRÊS LINHAS DE IMPORTAÇÃO. ELAS DEVEM COMEÇAR COM "https://"
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-app.js";
+import { getAuth } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-auth.js";
+import { getFirestore } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore.js";
 
-// Your web app's Firebase configuration
+// COLOQUE AS SUAS CHAVES AQUI DENTRO, EXATAMENTE COMO COPIOU DO FIREBASE
 const firebaseConfig = {
   apiKey: "AIzaSyDtjIKq3iMhNDh06WPS9aLiKrCtPm-otVo",
   authDomain: "ad-semeando-a-verdade.firebaseapp.com",
   projectId: "ad-semeando-a-verdade",
   storageBucket: "ad-semeando-a-verdade.firebasestorage.app",
-  messagingSenderId: "262805497693",
+  messagingSenderId: "26280549769",
   appId: "1:262805497693:web:c4a0c2a5da98d38fcdaab4"
 };
 
-// Initialize Firebase
 const app = initializeApp(firebaseConfig);
+export const auth = getAuth(app);
+export const db = getFirestore(app);
