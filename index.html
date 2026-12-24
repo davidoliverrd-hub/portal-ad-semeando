@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AD Semeando a Verdade</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+    <!-- Header -->
+    <header class="bg-blue-900 text-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center text-blue-900 font-bold text-xs overflow-hidden">
+                    <img src="assets/img/logo.png" alt="Logo" class="w-full h-full object-cover" onerror="this.style.display='none'">
+                </div>
+                <h1 class="font-bold text-xl leading-tight hidden sm:block">AD Semeando<br><span class="text-yellow-500">a Verdade</span></h1>
+            </div>
+            <nav class="hidden md:flex gap-6 font-semibold items-center">
+                <a href="index.html" class="text-yellow-400 transition">Início</a>
+                <a href="sobre.html" class="hover:text-yellow-400 transition">Sobre Nós</a>
+                <a href="programacao.html" class="hover:text-yellow-400 transition">Programação</a>
+                <a href="congregacoes.html" class="hover:text-yellow-400 transition">Congregações</a>
+                <a href="leitura.html" class="hover:text-yellow-400 transition">Leitura</a>
+                <a href="visitante.html" class="bg-yellow-500 text-blue-900 px-5 py-2 rounded-full hover:bg-yellow-400 transition shadow">Visitante</a>
+            </nav>
+            <button class="md:hidden text-2xl text-yellow-500" id="menu-btn"><i class="fas fa-bars"></i></button>
+        </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="relative bg-blue-900 text-white py-24 text-center bg-cover bg-center">
+        <div class="absolute inset-0 bg-blue-900 opacity-90"></div>
+        <div class="container mx-auto px-4 relative z-10">
+            <h2 class="text-4xl md:text-5xl font-bold mb-4 drop-shadow-md">Bem-vindo à Assembleia de Deus<br><span class="text-yellow-500">Semeando a Verdade</span></h2>
+            <p class="text-xl mb-8 font-light max-w-2xl mx-auto">Semeando a Palavra, cultivando a fé e vivendo o propósito de Deus em Brejo da Madre de Deus.</p>
+            <a href="visitante.html" class="bg-orange-500 text-white font-bold px-8 py-4 rounded-full text-lg hover:bg-orange-600 transition shadow-lg inline-block">Quero Conhecer</a>
+        </div>
+    </section>
+
+    <!-- Versículo do Dia -->
+    <section class="py-12 bg-white text-center border-b border-gray-200">
+        <div class="container mx-auto px-4 max-w-3xl">
+            <i class="fas fa-book-open text-4xl text-blue-200 mb-4"></i>
+            <p id="versiculo-texto" class="text-2xl italic font-serif text-gray-700 mb-4 leading-relaxed">"Conhecereis a verdade, e a verdade vos libertará."</p>
+            <p id="versiculo-ref" class="font-bold text-blue-900 uppercase tracking-widest text-sm">- João 8:32</p>
+        </div>
+    </section>
+
+    <!-- Próximos Eventos -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center mb-10">
+                <h3 class="text-3xl font-bold text-blue-900 border-l-4 border-yellow-500 pl-4">Próximos Eventos</h3>
+                <a href="programacao.html" class="hidden md:inline-block text-blue-600 font-semibold hover:text-orange-500 transition">Ver calendário completo &rarr;</a>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Event Card 1 -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-lg transition transform hover:-translate-y-1">
+                    <div class="bg-blue-900 text-white p-4 flex justify-between items-center">
+                        <div>
+                            <span class="block text-xl font-bold uppercase tracking-wider text-yellow-500">Domingo</span>
+                            <span class="block text-sm opacity-80">Semanalmente</span>
+                        </div>
+                        <div class="text-right">
+                            <span class="block text-2xl font-bold">09:00</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h4 class="font-bold text-xl mb-2 text-gray-800">Escola Bíblica Dominical</h4>
+                        <p class="text-gray-500 mb-4 text-sm line-clamp-2">Um tempo precioso de aprendizado das Escrituras Sagradas para todas as idades.</p>
+                        <p class="text-blue-900 font-semibold text-sm"><i class="fas fa-map-marker-alt text-orange-500 mr-2"></i> Igreja Sede</p>
+                    </div>
+                </div>
+
+                <!-- Event Card 2 -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-lg transition transform hover:-translate-y-1">
+                    <div class="bg-blue-900 text-white p-4 flex justify-between items-center">
+                        <div>
+                            <span class="block text-xl font-bold uppercase tracking-wider text-yellow-500">Domingo</span>
+                            <span class="block text-sm opacity-80">Semanalmente</span>
+                        </div>
+                        <div class="text-right">
+                            <span class="block text-2xl font-bold">19:00</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h4 class="font-bold text-xl mb-2 text-gray-800">Culto da Família</h4>
+                        <p class="text-gray-500 mb-4 text-sm line-clamp-2">Venha adorar a Deus conosco e receber uma palavra de esperança para o seu lar.</p>
+                        <p class="text-blue-900 font-semibold text-sm"><i class="fas fa-map-marker-alt text-orange-500 mr-2"></i> Igreja Sede</p>
+                    </div>
+                </div>
+
+                <!-- Event Card 3 -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-lg transition transform hover:-translate-y-1">
+                    <div class="bg-blue-900 text-white p-4 flex justify-between items-center">
+                        <div>
+                            <span class="block text-xl font-bold uppercase tracking-wider text-yellow-500">Terça</span>
+                            <span class="block text-sm opacity-80">Semanalmente</span>
+                        </div>
+                        <div class="text-right">
+                            <span class="block text-2xl font-bold">19:00</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h4 class="font-bold text-xl mb-2 text-gray-800">Culto de Doutrina</h4>
+                        <p class="text-gray-500 mb-4 text-sm line-clamp-2">Aprofundamento teológico e ensinamentos valiosos para a caminhada cristã.</p>
+                        <p class="text-blue-900 font-semibold text-sm"><i class="fas fa-map-marker-alt text-orange-500 mr-2"></i> Igreja Sede</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-8 md:hidden">
+                <a href="programacao.html" class="inline-block bg-blue-100 text-blue-900 px-6 py-3 rounded-full font-semibold">Ver calendário completo</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#0a192f] text-gray-300 py-12 border-t-4 border-yellow-500">
+        <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-10">
+            <div>
+                <div class="flex items-center gap-3 mb-4">
+                    <i class="fas fa-globe-americas text-blue-500 text-3xl"></i>
+                    <h4 class="font-bold text-xl text-white">AD Semeando a Verdade</h4>
+                </div>
+                <p class="text-sm leading-relaxed mb-6 opacity-80">Uma comunidade de irmãos reunidos pela fé, unidos pelo amor a Deus e pelo desejo de compartilhar a mensagem de Cristo.</p>
+                <a href="admin/index.html" class="text-xs text-gray-500 hover:text-white transition"><i class="fas fa-lock mr-1"></i> Acesso Restrito (Mídia)</a>
+            </div>
+            
+            <div>
+                <h4 class="font-bold text-lg mb-4 text-yellow-500 uppercase tracking-wider">Contato & Localização</h4>
+                <ul class="space-y-3 text-sm">
+                    <li class="flex items-start gap-3">
+                        <i class="fas fa-map-marker-alt text-orange-500 mt-1"></i>
+                        <span>Rua Dr. José Mariano, nº 67<br>Brejo da Madre de Deus - PE</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <i class="fab fa-whatsapp text-green-500"></i>
+                        <span>(Em breve)</span> <!-- Placeholder for WhatsApp -->
+                    </li>
+                </ul>
+            </div>
+            
+            <div>
+                <h4 class="font-bold text-lg mb-4 text-yellow-500 uppercase tracking-wider">Redes Sociais</h4>
+                <div class="flex gap-4">
+                    <a href="https://www.instagram.com/adsemeadoaverdade_oficial" target="_blank" class="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center hover:bg-gradient-to-tr from-yellow-400 to-fuchsia-600 hover:text-white transition shadow-lg text-xl"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center hover:bg-red-600 hover:text-white transition shadow-lg text-xl" title="Em breve"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="text-center text-xs opacity-50 mt-12 pt-6 border-t border-white/10">
+            <p>&copy; 2026 Assembleia de Deus Semeando a Verdade. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
